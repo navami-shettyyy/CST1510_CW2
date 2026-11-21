@@ -1,0 +1,4 @@
+# Never commit these
+DATA/users.txt
+DATA/app.db
+.streamlit/secrets.toml
