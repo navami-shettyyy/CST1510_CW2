@@ -1,0 +1,3 @@
+alice,$2b$12$6dYDjgni.gEL2Vh4sekt8.EoWlivg.cHNIKzCKh8KbDFQSIIcvJOG
+navami,$2b$12$/UtwOLSHxSbt2YT2yvbHheWRnfCIRF9yzQ1y1MM6xMz5/zGnrUACi
+tester,$2b$12$ga8kFRgd8J2Dlz/B.GVYYuSQxUfUdAMXqUCmDFwbVY.OqayETT8sG
