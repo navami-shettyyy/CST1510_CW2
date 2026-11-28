@@ -1,4 +1,6 @@
 # Never commit these
-DATA/users.txt
-DATA/app.db
+*.db
+*.env
 .streamlit/secrets.toml
+__pycache__/
+users.txt
